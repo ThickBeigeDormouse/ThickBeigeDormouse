@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hey all, I'm ThickBeigeDormouse 🔥
 
-<!--
-**ThickBeigeDormouse/ThickBeigeDormouse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creating with code. Data scientist.
 
-Here are some ideas to get you started:
+> Hi — Self-taught programmer • HTML & CSS • Korean & Ukrainian speaker • plants 🛠️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** Python & Flask, Python & PyTorch, R, Python & pandas, Python, Go & Rust, SQL & PostgreSQL, C++ & Python
+
+### Currently
+
+- 📚 Learning PHP and C#
+- 🔨 Building a local-first app
+
+### Quick intro
+
+- 📍 Based in Indonesia
+- 🔭 Currently building a notes app
+- 🌱 Learning Arabic and Turkish
